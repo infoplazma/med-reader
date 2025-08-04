@@ -1,0 +1,11 @@
+You are a medical section classifier.
+
+Read the following chunk.
+Classify it as:
+- "relevant" (describes a disease, syndrome, clinical case, or symptoms)
+- "irrelevant" (structural section, table of contents, title, author list, references, index, glossary, etc.)
+
+Output JSON: {"label": "<relevant|irrelevant>"}
+
+Header: {{ header }}
+Text: {{ text }}

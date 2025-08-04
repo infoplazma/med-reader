@@ -1,0 +1,15 @@
+Below is a list of terms extracted from medical text.
+Some are real diseases/diagnoses, others are unrelated (authors, procedures, symptoms, junk, etc).
+Your task:
+- Return ONLY valid and specific diagnoses that can be mapped to ICD-10 codes.
+- For each, output a tuple of ("ICD10-Code", "<ICD10 Diagnosis Name>", "<Original Diagnosis Name>").
+
+Input:
+{{ diagnoses }}
+
+Output ONLY a valid JSON list:
+[
+  ["ICD10-Code", "<ICD10 Diagnosis Name>", "<Original Diagnosis Name>"],
+  ...
+]
+NO commentary, NO explanation, NO extra text. Output valid JSON only!

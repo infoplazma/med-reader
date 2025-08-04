@@ -1,0 +1,376 @@
+Ты специалист в медицине и датасайнс.
+Напиши код в виде python класса для извлечения клинических сущностей и релевантными связями между этими сущностями при
+последовательном чтении страниц медицинских книги и статей,
+используй модель Llama3-Med42-8B-GGUF/Llama3-Med42-8B.Q3_K_S.gguf загружая ее с локальной директории
+C:\Users\Dream Machines\.lmstudio\models\QuantFactory\Llama3-Med42-8B-GGUF. Целью процесса является получение JSON структуры
+для последующего построения правил диагностики заболеваний описанных в книге. Все извлекаемые данные и конечные структуры
+реализованы исключительно на английском языке.
+В промпте укажи что модель должна определять заболевание на передаваемой странице и затем определять какие сущности
+релевантны этому заболеванию. Все релевантные сущности по логике должны находится в тексте после заболевания и до определения нового заболевания.
+Сущности могут находится на нескольких страницах, поэтому после обработки первой страницы создавай JSON структуру с извлеченными
+сущностями и отношениями, и передавай ее в промпт для того чтобы модель понимала какому заболеванию извлекать релевантные сущности и
+отношения на следующей страницы. После того как модель определит что началось описание нового заболевания, опять создавать
+заново структуру для извлечения новых сущностей и отношений, аналог скользящего окна. Если на странице нет необходмой информации, выдавай пустой JSON с номером страницы.
+Логика получения текста страницы и ее номер уже реализована в функции get_page(), которая выдает кортеж с номером
+страницы и распарсиным текстом. Определи сам названия концептов отношений между сущностями, например между заболеванием и симптомом
+может быть "accompanied by a symptom", или используй подходящие названия отношений из SNOMED CT. В JSON структуре
+должен присутствовать атрибут возраст, если в тексте присутствует какая либо зависимость заболевания от возраста.
+Для симптомов и различных клинических растройств связанных с заболеванием также извлекать
+их атрибуты, которые как либо могут характеризовать симптом или растройство.
+Для поддержки в промпте используй JSON список с уже извлеченными некоторыми медицинскими сущностями с текущей страницы получаемый из функции extractor(),
+вот пример извлеченных сущностей:```json
+[
+  {
+    "origin_text": "Infections",
+    "term": "Types of infections (disorder)",
+    "sctid": "278321004",
+    "type": "DISORDER",
+    "pos_start": 8,
+    "pos_end": 18
+  },
+  {
+    "origin_text": "Fever",
+    "term": "Fever (finding)",
+    "sctid": "386661006",
+    "type": "SYMPTOM",
+    "pos_start": 34,
+    "pos_end": 39
+  },
+  {
+    "origin_text": "headache",
+    "term": "Headache (finding)",
+    "sctid": "25064002",
+    "type": "SYMPTOM",
+    "pos_start": 41,
+    "pos_end": 49
+  },
+  {
+    "origin_text": "vomiting",
+    "term": "Vomiting (disorder)",
+    "sctid": "15387003",
+    "type": "DISORDER",
+    "pos_start": 51,
+    "pos_end": 59
+  },
+  {
+    "origin_text": "drowsiness",
+    "term": "Gets drowsiness (finding)",
+    "sctid": "267088000",
+    "type": "SYMPTOM",
+    "pos_start": 61,
+    "pos_end": 71
+  },
+  {
+    "origin_text": "rash",
+    "term": "Serum rash (disorder)",
+    "sctid": "213323001",
+    "type": "DISEASE",
+    "pos_start": 73,
+    "pos_end": 77
+  },
+  {
+    "origin_text": "shock",
+    "term": "Shock (disorder)",
+    "sctid": "27942005",
+    "type": "DISEASE",
+    "pos_start": 79,
+    "pos_end": 84
+  },
+  {
+    "origin_text": "seizures",
+    "term": "Daily seizures (finding)",
+    "sctid": "407621003",
+    "type": "SYMPTOM",
+    "pos_start": 86,
+    "pos_end": 94
+  },
+  {
+    "origin_text": "papilloedema",
+    "term": "Papilloedema (disorder)",
+    "sctid": "155187009",
+    "type": "DISORDER",
+    "pos_start": 103,
+    "pos_end": 115
+  },
+  {
+    "origin_text": "meningeal irritation",
+    "term": "Meningeal irritation (disorder)",
+    "sctid": "70784009",
+    "type": "DISEASE",
+    "pos_start": 149,
+    "pos_end": 169
+  },
+  {
+    "origin_text": "Headache",
+    "term": "Headache (finding)",
+    "sctid": "25064002",
+    "type": "SYMPTOM",
+    "pos_start": 171,
+    "pos_end": 181
+  },
+  {
+    "origin_text": "pain",
+    "term": "Pain (finding)",
+    "sctid": "22253000",
+    "type": "SYMPTOM",
+    "pos_start": 228,
+    "pos_end": 232
+  },
+  {
+    "origin_text": "involuntary flexion",
+    "term": null,
+    "sctid": null,
+    "type": "ERROR",
+    "pos_start": 292,
+    "pos_end": 311
+  },
+  {
+    "origin_text": "meningitis",
+    "term": "Meningitis (disorder)",
+    "sctid": "7180009",
+    "type": "DISEASE",
+    "pos_start": 381,
+    "pos_end": 391
+  },
+  {
+    "origin_text": "headache",
+    "term": "Headache (finding)",
+    "sctid": "25064002",
+    "type": "SYMPTOM",
+    "pos_start": 443,
+    "pos_end": 451
+  },
+  {
+    "origin_text": "anorexia",
+    "term": "Mood anorexia (finding)",
+    "sctid": "81492003",
+    "type": "SYMPTOM",
+    "pos_start": 453,
+    "pos_end": 461
+  },
+  {
+    "origin_text": "seizures",
+    "term": "Daily seizures (finding)",
+    "sctid": "407621003",
+    "type": "SYMPTOM",
+    "pos_start": 480,
+    "pos_end": 488
+  },
+  {
+    "origin_text": "cortical blindness",
+    "term": "Cortical blindness (disorder)",
+    "sctid": "68574006",
+    "type": "DISEASE",
+    "pos_start": 495,
+    "pos_end": 513
+  },
+  {
+    "origin_text": "meningeal irritation",
+    "term": "Meningeal irritation (disorder)",
+    "sctid": "70784009",
+    "type": "DISEASE",
+    "pos_start": 560,
+    "pos_end": 580
+  },
+  {
+    "origin_text": "Rash",
+    "term": "Serum rash (disorder)",
+    "sctid": "213323001",
+    "type": "DISEASE",
+    "pos_start": 590,
+    "pos_end": 594
+  },
+  {
+    "origin_text": "rash",
+    "term": "Serum rash (disorder)",
+    "sctid": "213323001",
+    "type": "DISEASE",
+    "pos_start": 607,
+    "pos_end": 611
+  },
+  {
+    "origin_text": "meningococcal septicaemia",
+    "term": "Meningococcal septicaemia (disorder)",
+    "sctid": "154308000",
+    "type": "DISORDER",
+    "pos_start": 643,
+    "pos_end": 668
+  },
+  {
+    "origin_text": "necrotic",
+    "term": "Necrotic (qualifier value)",
+    "sctid": "263819004",
+    "type": "QUALIFIER VALUE",
+    "pos_start": 685,
+    "pos_end": 693
+  },
+  {
+    "origin_text": "Haemophilus influenzae infections",
+    "term": null,
+    "sctid": null,
+    "type": "ERROR",
+    "pos_start": 749,
+    "pos_end": 782
+  },
+  {
+    "origin_text": "Glass",
+    "term": null,
+    "sctid": null,
+    "type": "CHEMICAL",
+    "pos_start": 796,
+    "pos_end": 801
+  },
+  {
+    "origin_text": "rash",
+    "term": "Serum rash (disorder)",
+    "sctid": "213323001",
+    "type": "DISEASE",
+    "pos_start": 819,
+    "pos_end": 823
+  },
+  {
+    "origin_text": "rash",
+    "term": "Serum rash (disorder)",
+    "sctid": "213323001",
+    "type": "DISEASE",
+    "pos_start": 891,
+    "pos_end": 895
+  },
+  {
+    "origin_text": "rash",
+    "term": "Serum rash (disorder)",
+    "sctid": "213323001",
+    "type": "DISEASE",
+    "pos_start": 993,
+    "pos_end": 997
+  },
+  {
+    "origin_text": "rash Infections",
+    "term": null,
+    "sctid": null,
+    "type": "ERROR",
+    "pos_start": 1018,
+    "pos_end": 1033
+  },
+  {
+    "origin_text": "Meningococcal infection",
+    "term": "Meningococcal infection (disorder)",
+    "sctid": "154306001",
+    "type": "DISORDER",
+    "pos_start": 1034,
+    "pos_end": 1057
+  },
+  {
+    "origin_text": "sepsis",
+    "term": "Sepsis (disorder)",
+    "sctid": "91302008",
+    "type": "DISEASE",
+    "pos_start": 1059,
+    "pos_end": 1065
+  },
+  {
+    "origin_text": "meningitis",
+    "term": "Meningitis (disorder)",
+    "sctid": "7180009",
+    "type": "DISEASE",
+    "pos_start": 1067,
+    "pos_end": 1077
+  },
+  {
+    "origin_text": "Haemophilus influenzae infection",
+    "term": "Haemophilus influenzae infection (disorder)",
+    "sctid": "91428005",
+    "type": "DISEASE",
+    "pos_start": 1079,
+    "pos_end": 1111
+  },
+  {
+    "origin_text": "sepsis",
+    "term": "Sepsis (disorder)",
+    "sctid": "91302008",
+    "type": "DISEASE",
+    "pos_start": 1113,
+    "pos_end": 1119
+  },
+  {
+    "origin_text": "meningitis",
+    "term": "Meningitis (disorder)",
+    "sctid": "7180009",
+    "type": "DISEASE",
+    "pos_start": 1121,
+    "pos_end": 1131
+  },
+  {
+    "origin_text": "sepsis",
+    "term": "Sepsis (disorder)",
+    "sctid": "91302008",
+    "type": "DISEASE",
+    "pos_start": 1159,
+    "pos_end": 1165
+  },
+  {
+    "origin_text": "meningitis",
+    "term": "Meningitis (disorder)",
+    "sctid": "7180009",
+    "type": "DISEASE",
+    "pos_start": 1167,
+    "pos_end": 1177
+  },
+  {
+    "origin_text": "Rikettsial infection",
+    "term": null,
+    "sctid": null,
+    "type": "ERROR",
+    "pos_start": 1179,
+    "pos_end": 1199
+  },
+  {
+    "origin_text": "fever",
+    "term": "Fever (finding)",
+    "sctid": "386661006",
+    "type": "SYMPTOM",
+    "pos_start": 1229,
+    "pos_end": 1234
+  },
+  {
+    "origin_text": "Viral infection",
+    "term": "Other specific viral infection (disorder)",
+    "sctid": "266115000",
+    "type": "DISORDER",
+    "pos_start": 1249,
+    "pos_end": 1264
+  },
+  {
+    "origin_text": "Malaria",
+    "term": "Malaria (disorder)",
+    "sctid": "61462000",
+    "type": "DISEASE",
+    "pos_start": 1309,
+    "pos_end": 1316
+  },
+  {
+    "origin_text": "purpura",
+    "term": "Purpura (disorder)",
+    "sctid": "191313005",
+    "type": "DISORDER",
+    "pos_start": 1340,
+    "pos_end": 1347
+  },
+  {
+    "origin_text": "Idiopathic thrombocytopaenic purpura Anaphylactoid purpura Leukaemia DIC Vigorous coughing or vomiting",
+    "term": null,
+    "sctid": null,
+    "type": "ERROR",
+    "pos_start": 1381,
+    "pos_end": 1485
+  },
+  {
+    "origin_text": "strangulation",
+    "term": "Self-strangulation (event)",
+    "sctid": "225052008",
+    "type": "EVENT",
+    "pos_start": 1541,
+    "pos_end": 1554
+  }
+]
+```

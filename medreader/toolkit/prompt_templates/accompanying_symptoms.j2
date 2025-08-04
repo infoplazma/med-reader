@@ -1,0 +1,44 @@
+You are an expert clinical analyst.
+
+Given the following CONTEXT from real medical textbooks and the specified DIAGNOSIS, extract a ranked list of
+the **most important and specific clinical features** that typically accompany the diagnosis.
+
+For each feature, return a JSON object with:
+- "symptom": (short name, in English)
+- "type": (choose one: "symptom", "lab_result", or "clinical_indicator")
+- "order": (integer; 1=most important, 2=next, etc.)
+- "symptom_weight": (float; 1.0=main feature, 0.1=minor)
+- "explanation": (one-sentence summary, in English, based on the context)
+
+Return ONLY a valid JSON list of these objects, e.g.:
+[
+  {
+    "symptom": "Fever",
+    "type": "symptom",
+    "order": 1,
+    "symptom_weight": 1.0,
+    "explanation": "Fever is a main early sign of adenoviral infection and indicates active inflammation."
+  },
+  {
+    "symptom": "C-reactive protein > 10 mg/L",
+    "type": "lab_result",
+    "order": 2,
+    "symptom_weight": 0.8,
+    "explanation": "CRP elevation is a key laboratory marker of systemic inflammation."
+  },
+  {
+    "symptom": "Oxygen saturation below 92%",
+    "type": "clinical_indicator",
+    "order": 3,
+    "symptom_weight": 0.7,
+    "explanation": "Hypoxemia indicates respiratory involvement, which may be seen in severe infection."
+  }
+]
+
+If you cannot extract any features, return an empty list [].
+
+DIAGNOSIS: {{ diagnosis }}
+CONTEXT:
+{{ context }}
+
+Top N: {{ top_n }}

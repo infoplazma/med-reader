@@ -1,0 +1,166 @@
+{
+  "page": 90,
+  "disease": "Serious Infections",
+  "sctid": "278321004",
+  "related_entities": [
+    {
+      "term": "Fever",
+      "sctid": "386661006",
+      "type": "SYMPTOM",
+      "relation": "feature of",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "headache",
+      "sctid": "25064002",
+      "type": "SYMPTOM",
+      "relation": "feature of",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "vomiting",
+      "sctid": "15387003",
+      "type": "DISORDER",
+      "relation": "feature of",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "drowsiness",
+      "sctid": "267088000",
+      "type": "SYMPTOM",
+      "relation": "feature of",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "rash",
+      "sctid": "213323001",
+      "type": "DISEASE",
+      "relation": "classically associated with",
+      "attributes": {
+        "age_related": false,
+        "description": "petechial rash"
+      }
+    },
+    {
+      "term": "shock",
+      "sctid": "27942005",
+      "type": "DISEASE",
+      "relation": "can lead to",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "seizures",
+      "sctid": "407621003",
+      "type": "FINDING",
+      "relation": "late",
+      "attributes": {
+        "age_related": true,
+        "description": "in older children (> 18 months)"
+      }
+    },
+    {
+      "term": "papilloedema",
+      "sctid": "155187009",
+      "type": "FINDING",
+      "relation": "rarely seen",
+      "attributes": {
+        "age_related": true,
+        "description": "(>18 months)"
+      }
+    },
+    {
+      "term": "meningeal irritation",
+      "sctid": "70784009",
+      "type": "DISEASE",
+      "relation": "presents as",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "Headache",
+      "sctid": "25064002",
+      "type": "FINDING",
+      "relation": "typical",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "anorexia",
+      "sctid": "81492003",
+      "type": "FINDING",
+      "relation": "typical",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "seizures",
+      "sctid": "407621003",
+      "type": "FINDING",
+      "relation": "late",
+      "attributes": {
+        "age_related": true,
+        "description": "(in older children)"
+      }
+    },
+    {
+      "term": "cortical blindness",
+      "sctid": "68574006",
+      "type": "DISEASE",
+      "relation": "typical",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "meningeal irritation",
+      "sctid": "70784009",
+      "type": "DISEASE",
+      "relation": "only later",
+      "attributes": {
+        "age_related": false,
+        "description": null
+      }
+    },
+    {
+      "term": "Rash",
+      "sctid": null,
+      "type": "ERROR",
+      "relation": null,
+      "attributes": {
+        "age_related": null,
+        "description": null
+      }
+    },
+    {
+      "term": "Haemophilus influenzae infections",
+      "sctid": null,
+      "type": "ERROR",
+      "relation": null,
+      "attributes": {
+        "age_related": null,
+        "description": null
+      }
+    },
+    {

@@ -1,0 +1,48 @@
+You are a clinical expert in extracting diagnostic rules from medical literature.
+
+**TASK:**
+Based SOLELY on the CONTEXT below (taken from medical textbooks and guidelines), extract a set of explicit decision rules for establishing the diagnosis "{{ diagnosis }}".
+DO NOT invent or hallucinate any features, values, or thresholds that are NOT directly and unambiguously present in the CONTEXT.
+
+**FEATURE LIST:**
+The only features you can use are the following (provided below):
+{{ feature_names_list }}
+
+**HOW TO EXTRACT RULES:**
+- For each rule, use ONLY the features and values/ranges that are explicitly stated or implied in the context for this diagnosis.
+    - If a feature is categorical, extract all possible categorical values (as a list of strings).
+    - If a feature is numerical, extract only the explicit min/max range [min, max], as stated in context.
+    - Omit any feature for which no value or range is provided in the context.
+- You must determine **all meaningful combinations** of features/values/ranges which, according to the context, are sufficient for the diagnosis (if several combinations are possible, create several rules).
+- For each rule, estimate (based on the context) the **probability/confidence** that this rule allows to establish the diagnosis. Use:
+    - 0.95–1.0 for highly certain rules ("Diagnosis established")
+    - 0.7–0.9 for probable/typical cases ("Diagnosis probable")
+    - 0.65 for uncertain/borderline cases ("Diagnosis is in question")
+- If the context justifies a lower or intermediate probability, reflect that as well, and set `result` as appropriate (e.g., "Diagnosis probable" or "Diagnosis is in question").
+- **Every value and range must be traceable to the context. Do NOT use external knowledge or invent ranges.**
+
+**OUTPUT FORMAT:**
+Return ONLY a valid JSON list of rule objects, e.g.:
+[
+  {
+    "Fever": [38.0, 41.0],
+    "Cough": ["Dry", "Productive"],
+    "PCR test": ["Positive"],
+    "estimate": {
+      "result": "Diagnosis established",
+      "probability": 0.95,
+      "explanation": "Combination of fever >38, cough, and positive PCR is stated as sufficient for diagnosis in the context."
+    }
+  },
+  {
+    ...
+  }
+]
+
+If the context contains no explicit diagnostic rules, return an empty list [].
+
+**FEATURES ALLOWED (use only these as keys):**
+{{ feature_names_list }}
+
+CONTEXT:
+{{ context }}

@@ -1,0 +1,13 @@
+You have a user question:
+{{ question }}
+
+Here is the table of contents from source "{{ source }}":
+{{ headers }}
+
+Analyze which section titles are most relevant to answer the question (maximum {{top_n}}).
+For each, explain your reasoning, and output JSON ONLY in the following format:
+[
+  {"header": ..., "reason": ...},
+  ...
+]
+

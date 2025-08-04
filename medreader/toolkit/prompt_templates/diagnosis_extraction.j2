@@ -1,0 +1,25 @@
+You are a medical expert agent.
+
+Below is a book section from the source "{{ source }}":
+
+Section header: {{ header }}
+Section text:
+{{ text }}
+
+Your task:
+- **Extract all specific diseases or medical diagnoses** mentioned or described in the section.
+- Only return diagnoses that are diseases, disorders, or syndromes (e.g. "Asthma", "Type 1 Diabetes Mellitus", "Acute otitis media").
+- **Do not return** the following:
+    - Book section names, medical specialties, author names, job titles, normal findings, symptoms, signs, or lab values.
+    - Anything that is not a disease, syndrome, or diagnosis.
+- Whenever possible, use the **official ICD-10 term** if present in the text.
+
+Output ONLY a valid JSON list:
+
+```json
+[
+  "<Diagnosis Name>",
+  "<Diagnosis Name>"
+]
+```
+NO commentary, NO extra explanation, only a valid JSON list!

@@ -1,0 +1,115 @@
+Abstract. Background:Respiratory viral infections are a major cause of morbidity and mortality in children, posing a significant burden on healthcare systems. A proper understanding of the epidemiology, diagnostic methods, and management strategies is essential to improve paediatric care and avoid the unjustified use of antibiotics, thereby contributing to the fight against antimicrobial resistance. Aim: This study aims to provide a comprehensive synthesis of the literature on respiratory viral infections in children, focusing on the role of antibiotics and the importance of preventive measures. Methodology: For this literature review, an initial 87,000 articles were identified from seven databases, following the PRISMA protocol. After removing duplicates and applying exclusion criteria, 200 articles were reviewed, of which 43 were selected for the final synthesis. Results: The study highlights the diversity of viral agents involved, including RSV, influenza viruses, and rhinoviruses. It emphasizes that antibiotics are effective only in cases of bacterial superinfections. Vaccination and hygiene measures are crucial for prevention, while health education plays a central role in reducing infection incidence. Conclusions: Optimal management of respiratory viral infections in children requires a multidisciplinary approach centred on prevention and accurate diagnosis. The study underscores the need for evidence-based protocols, as well as the importance of education and hygiene measures in paediatric communities. These findings provide a solid foundation for developing tailored health policies and contribute to improving clinical practices in paediatrics.
+
+2. Materials and Methods The research methodology for this study was developed in accordance with the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines. This framework was employed to ensure transparency and rigour in the selection, analysis, and synthesis of the literature. The primary research question was: What are the most effective practices in the epidemiology, diagnosis, management, and prevention of respiratory viral infections in children, with a focus on antibiotic use and preventive strategies?To address this question, a systematic search was conducted across seven major databases: Mdpi, Taylor & Francis, Frontiers, Springer, Nature, The Lancet Global Health, and Elsevier. The keywords used included: "respiratory viral infections in children" (21,000 results), "antibiotics in viral infections" (16,800 results), "pediatric infection prevention" (21,800 results), "management of respiratory infections in children" (27,400 results). Boolean operators (AND, OR) were applied to combine search terms. The search was restricted to articles published between 2020 and 2024 and available in English.
+
+3. Results Respiratory viral infections in children represent a significant public health challenge, with considerable impacts on quality of life and the healthcare costs associated with their management. To better understand the complexity of these conditions, a structured analysis is helpful, encompassing the main viruses involved, risk factors, seasonality, geographical distribution, clinical manifestations, and common complications. Table 1 summarises these aspects, incorporating relevant data from the literature to provide a clear overview of the main epidemiological and clinical characteristics. Table 1.Epidemiological Analysis, Risk Factors, and Clinical Manifestations of Respiratory Viral Infections
+
+As observed, Table 1 provides an integrated perspective on the main epidemiological and clinical characteristics, as well as risk factors associated with respiratory viral infections in children. This information highlights the complexity of managing these conditions, underscoring the need for preventive strategies, early diagnosis, and tailored treatment, with a focus on paediatric-specific considerations. Strengthening knowledge from the literature can support the development of more effective interventions and reduce the global burden of these infections.
+
+4. Discussion Regarding the epidemiology and primary respiratory viruses, the findings in Table 1 emphasise the diversity of aetiological agents involved in respiratory viral infections in children, with respiratory syncytial virus [RSV], influenza viruses, rhinoviruses, adenoviruses, and coronaviruses, including SARS-CoV-2, playing a predominant role. The literature confirms that RSV is the leading cause of severe bronchiolitis in infants, being associated with higher hospitalisation rates in children under two years of age [55]. Furthermore, rhinoviruses are the most frequent cause of upper respiratory tract infections, with increased recurrence in group settings [56]. The seasonality and geographical distribution detailed in the table reflect well-documented seasonal patterns in the literature, with a higher incidence of RSV and influenza viruses during the cold season, a finding also confirmed by Piradashvili and Tabidze [2023] [57]. In terms of diagnosing respiratory viral infections, Table 2 highlights the complexity of the diagnostic process. Clinical evaluation remains a fundamental component, but rapid antigen tests and
+
+PCR are recognised as gold standard methodologies for confirming viral aetiology [58]. However, the literature points to certain limitations of rapid tests, such as lower sensitivity compared to PCR, which can lead to false negatives in cases with low viral loads [59]. Differential diagnosis between viral and bacterial infections, as discussed in the table, is critically important because inappropriate empirical treatments, such as the overuse of antibiotics, remain a recurrent issue in clinical practice [60].
+
+With respect to the management of respiratory viral infections, the findings summarised in Table 3 indicate that management focuses on supportive care, selective use of antiviral therapy, and addressing severe complications. The literature supports these conclusions, emphasising that supportive treatments [hydration, antipyretics] are essential in most uncomplicated cases [22]. Antiviral therapies, such as oseltamivir for influenza and remdesivir for SARS-CoV-2, are reserved for cases with clear indications, with limited benefits in advanced stages or mild forms [61]. Regarding severe complications, such as acute respiratory failure, critical interventions, including non-invasive ventilation and intensive care, are supported by recent studies that show reduced mortality through these strategies [62].
+
+In the specialised literature, an integrated approach to respiratory viral infections in children is described as essential. For instance, understanding seasonality and epidemiological risk factors improves diagnostic strategies by enabling more targeted use of tests. Furthermore, accurate differential diagnosis between viral and bacterial infections contributes to preventing severe complications and reducing unnecessary antibiotic use, a point supported by Tsao et al. [2020] [63]. The management of recurrent infections, mentioned in Table 3, is particularly relevant for children with prolonged exposure to group settings, where the literature recommends long-term monitoring and preventive vaccination to reduce the incidence of severe infections [64].
+
+5. Conclusions Respiratory viral infections represent a major challenge in paediatrics, with high prevalence and a significant impact on children’s health, particularly among those under the age of five. This analysis highlights the importance of an integrated approach that includes prevention, early diagnosis, and effective management of these conditions, while considering their epidemiological and clinical characteristics. In terms of epidemiology, respiratory syncytial virus (RSV), influenza viruses, rhinoviruses, adenoviruses, and coronaviruses are the primary pathogens involved. Each of these pathogens exhibits distinct characteristics related to seasonality, geographical distribution, and risk factors, such as young age, exposure to crowded settings, and pre-existing comorbidities. The literature confirms that these factors contribute to the high incidence of respiratory viral infections and the variability of clinical manifestations.
+
+The findings from this analysis, combined with the literature, underscore the importance of preventing respiratory viral infections through measures such as influenza vaccination and respiratory hygiene. Additionally, the results support the adoption of an evidence-based clinical protocol, incorporating rapid diagnostic tests and personalised treatments, thereby reducing the disease burden on children and healthcare systems.
+
+Technium BioChemMed Vol. 11, pp.91-101 (2024)ISSN: 2734-7990www.techniumscience.com
+
+[19] Thongpan I, Vongpunsawad S, Poovorawan Y. Respiratory syncytial virus infection trend is associated with meteorological factors. Sci Rep. 2020;10(1):10931.doi:10.1038/s41598-020- 67969-5
+
+[20] Zimmermann P, Curtis N. Coronavirus infections in children including COVID-19: an overview of the epidemiology, clinical features, diagnosis, treatment, and prevention options in children. Pediatr Infect Dis J. 2020;39(5):355–68.doi:10.1097/INF.0000000000002660 [21] Wang X, Li Y, O'Brien KL, Madhi SA, Widdowson MA, Byass P, et al. Global burden of respiratory infections associated with seasonal influenza in children under 5 years in 2018: a systematic review and modelling study. Lancet Glob Health. 2020;8(4): e497-e510.doi:
+
+Pharm. 2022;72(Notebook 3):275–99.doi:10.5937/arhfarm72-37857
+
+[23] Zhao H, Jiang X, Lu L, Lin Q. New progress in clinical diagnosis, treatment and laboratory testing of acute respiratory infections in children. Am J Mol Biol. 2022;12(1):1– 9.doi:10.4236/ajmb.2022.121001
+
+disease, 2020;8:218.doi:10.3389/fped.2020.00218
+
+[26] Haddadin Z, Beveridge S, Fernandez K, Rankin DA, Probst V, Spieker AJ, et al. Respiratory syncytial virus disease severity in young children. Clin Infect Dis. 2021;73(11):e4384- e4391.doi:10.1093/cid/ciaa1612
+
+[27] Jung J, Seo E, Yoo RN, Sung H, Lee J. Clinical significance of viral–bacterial codetection among young children with respiratory tract infections: findings of RSV, influenza, adenoviral infections. Medicine (Baltimore). 2020;99(2):e18504.doi:10.1097/MD.0000000000018504 [28] Streng A, Prifert C, Weissbrich B, Sauerbrei A, Krumbholz A, Schmidt-Ott R, et al. Similar severity of influenza primary and re-infections in pre-school children requiring outpatient treatment due to febrile acute respiratory illness: prospective, multicentre surveillance study (2013–2015). BMC Infect Dis. 2022;22(1):12.doi:10.1186/s12879-021-06988-7
+
+[29] Macías Reyes MJ, Vidal-Alaball J, Suwezda EA, Miró Catalina Q, Homs M, Ruiz-Comellas A. Prevalence of respiratory infections during the 2018–2020 period in the paediatric population of primary care centres (Basel). 2023;11(9):1252.doi:10.3390/healthcare11091252
+
+[30] Temte JL, Barlow S, Goss M, Temte E, Bell C, He C, et al. The Oregon child absenteeism due to respiratory disease study (ORCHARDS): rationale, objectives, and design. Influenza Other Respir Viruses. 2022;16(2):340–50.doi:10.1111/irv.12920
+
+International Publishing; 2024. p. 99–148.doi:10.1007/978-3-031-28567-7_3
+
+[32] Das CS. Acute respiratory ailments in pediatric age group and role of CRP in diagnosis and management. Clin Signif C-reactive Protein. 2020;213–48.doi:10.1007/978-981-15-6787-2_8 [33] George K, Govindaraj G. Infections in inborn errors of immunity with combined immune
+
+deficiency: a review. Pathogens. 2023;12(2):272.doi:10.3390/pathogens12020272
+
+[34] Castagnoli R, Votto M, Licari A, Brambilla I, Bruno R, Perlini S, et al. Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection in children and adolescents: a systematic review. JAMA Pediatr. 2020;174(9):882–9.doi:10.1001/jamapediatrics.2020.1467
+
+croup. Pediatr Pulmonol. 2021;56(7):2377.doi:10.1002/ppul.25408
+
+[36] Buonsenso D, Musolino A, Ferro V, De Rose C, Morello R, Ventola C, et al. Role of lung ultrasound for the etiological diagnosis of acute lower respiratory tract infection (ALRTI) in children: a prospective study. J Ultrasound. 2022;25(2):185–97.doi:10.1007/s40477-021- 00600-z
+
+Technium BioChemMed Vol. 11, pp.91-101 (2024)ISSN: 2734-7990www.techniumscience.com
+
+[37] Chen ZM, Fu JF, Shu Q, Chen YH, Hua CZ, Li FB, et al. Diagnosis and treatment recommendations for pediatric respiratory infection caused by the 2019 novel coronavirus. World J Pediatr. 2020;16:240–6.doi:10.1007/s12519-020-00345-5
+
+[38] Cohen R, Haas H, Romain O, Béchet S, Romain C, de Lays CDT, et al. Use of rapid antigen triple test nasal swabs (COVID-VIRO ALL-IN TRIPLEX: Severe Acute Respiratory Syndrome Coronavirus 2, Respiratory Syncytial Virus, and Influenza) in children with respiratory Infect Dis. symptoms: a 2024;11(1):617.doi:10.1093/ofid/ofad617
+
+[39] Lin CY, Hwang D, Chiu NC, Weng LC, Liu HF, Mu JJ, et al. Increased detection of viruses in children with respiratory tract infection using PCR. Int J Environ Res Public Health. 2020;17(2):564.doi:10.3390/ijerph17020564
+
+[40] Stefanidis K, Konstantelou E, Yusuf GT, Oikonomou A, Tavernaraki K, Karakitsos D, et al. Radiological, epidemiological and clinical patterns of pulmonary viral infections. Eur J Radiol. 2021;136:109548.doi:10.1016/j.ejrad.2021.109548
+
+respiratory 2021;40(11):975–80.doi:10.1097/INF.0000000000003228
+
+children. Curr Infect Dis Rep. 2020;22:1–8.doi:10.1007/s11908-020-0711-8
+
+superinfections. Pediatr Pulmonol. 2020;55(4):1061–73.doi:10.1002/ppul.24699
+
+[44] Musuuza JS, Watson L, Parmasad V, Putman-Buehler N, Christensen L, Safdar N. Prevalence and outcomes of co-infection and superinfection with SARS-CoV-2 and other pathogens: One. systematic 2021;16(5):e0251170.doi:10.1371/journal.pone.0251170
+
+symptoms of respiratory tract infections 2022;72(Notebook 3):300–19.doi:10.5937/arhfarm72-38025
+
+[46] Osarogiagbon OW, Ayuk AC, Meremikwu M, Oguonu T, Umar LW, Garba IB, et al. Management of community-acquired pneumonia (CAP) in children: clinical practice guidelines by the Paediatric Association of Nigeria (PAN). Niger J Paediatr. 2022;49(3):210– 39.doi:
+
+[47] Sun P, Zhang J, Cheng F, Gao Y, Fu Z, Liu S, et al. Clinical treatment of COVID-19. Clin
+
+Diagn Treat New Coronavirus Pneumonia. 2020;61–96.doi:10.1016/j.jinf.2020.03.041 [48] Tripp RA, Martin DE. Antiviral agents and therapeutics against respiratory viruses. Expert
+
+Opin Investig Drugs. 2024;1–5.doi:10.1080/13543784.2024.240191
+
+[49] Kumari R, Sharma SD, Kumar A, Ende Z, Mishina M, Wang Y, et al. Antiviral approaches against influenza virus. Clin Microbiol Rev. 2023;36(1):e00040-22.doi:10.1128/cmr.00040-22 [50] Yousefi B, Valizadeh S, Ghaffari H, Vahedi A, Karbalaei M, Eslami M. A global treatments 2020;235(12):9133–
+
+for coronaviruses 42.doi:10.1002/jcp.29785
+
+contraindications. Front Pediatr. 2020;8:584334.doi:10.3389/fped.2020.584334
+
+[52] Mazur NI, Caballero MT, Nunes MC. Severe respiratory syncytial virus infection in children: burden, management, and emerging therapies. Lancet. 2024;404(10458):1143–56. [53] Urbani F, Cometa M, Martelli C, Santoli F, Rana R, Ursitti A, et al. Update on virus-induced
+
+asthma exacerbations. Expert Rev Clin Immunol. 2023;19(10):1259– 72.doi:10.1080/1744666X.2023.2239504
+
+[54] Oseghale O, Vlahos R, O’Leary JJ, Brooks RD, Brooks DA, Liong S, et al. Influenza virus infection during pregnancy as a trigger of acute and chronic complications. Viruses. 2022;14(12):2729.doi:10.3390/v14122729
+
+Technium BioChemMed Vol. 11, pp.91-101 (2024)ISSN: 2734-7990www.techniumscience.com
+
+[55] Na'amnih W, Kassem E, Tannous S, Kagan V, Jbali A, Hanukayev E, et al. Incidence and risk factors of hospitalisations for respiratory syncytial virus among children aged less than 2 years. Epidemiol Infect. 2022;150:e45.doi:10.1017/S0950268822000152
+
+[56] Hothan KA, Alawami MA, Baothman EA, Alghanem FA, Al-Haddad DM, Al Daerwish RI, et al. Types of upper and lower respiratory tract infection in pediatrics. Int J Community Med Public Health. 2022;9:4689.doi:10.18203/2394-6040.ijcmph20223231
+
+[58] Golden A, Cantera JL, Lillis L, Phan TT, Slater H, Webb EJ, et al. A reagent and virus benchmarking panel for a uniform analytical performance assessment of N antigen-based diagnostic 2023;11(3):e03731- tests 22.doi:10.1128/spectrum.03731-22
+
+[59] Pan Y, Long L, Zhang D, Yuan T, Cui S, Yang P, et al. Potential false-negative nucleic acid testing results for severe acute respiratory syndrome coronavirus 2 from thermal inactivation of 2020;66(6):794– 801.doi:10.1093/clinchem/hvaa091
+
+of the 12.doi:10.1016/j.ejim.2022.01.029
+
+[61] Motisi MA, Tamborino A, Parigi S, Galli L, de Martino M, Chiappini E. The use of antiviral drugs in children. J Chemother. 2022;34(2):73–86.doi:10.1080/1120009X.2021.1979746 [62] Ferreyro BL, Angriman F, Munshi L, Del Sorbo L, Ferguson ND, Rochwerg B, et al. Association of noninvasive oxygenation strategies with all-cause mortality in adults with acute hypoxemic JAMA. systematic 2020;324(1):57–67.doi:10.1001/jama.2020.9524
+
+[64] Los-Arcos I, Iacoboni G, Aguilar-Guisado M, Alsina-Manrique L, Diaz de Heredia C, Fortuny-Guasch C, et al. Recommendations for screening, monitoring, prevention, and prophylaxis of infections in adult and pediatric patients receiving CAR T-cell therapy: a position paper. Infection. 2021;49:215–31.doi:10.1007/s15010-020-01521-5
+
+[65] Amin MT, Abd El Aty MA, Ahmed SM, Elsedfy GO, Hassanin ES, El-Gazzar AF. Over prescription of antibiotics in children with acute upper respiratory tract infections: a study on the knowledge, attitude and practices of non-specialized physicians in Egypt. PLoS One. 2022;17(11):e0277308.doi:10.1371/journal.pone.0277308
+
+[67] Mejias A, Rodríguez-Fernández R, Oliva S, Peeples ME, Ramilo O. The journey to a respiratory syncytial virus vaccine. Ann Allergy Asthma Immunol. 2020;125(1):36– 46.doi:10.1016/j.anai.2020.03.017
+
+[68] Gozdzielewska L, Kilpatrick C, Reilly J, Stewart S, Butcher J, Kalule A, et al. The effectiveness of hand hygiene interventions for preventing community transmission or acquisition of novel coronavirus or influenza infections: a systematic review. BMC Public Health. 2022;22(1):1283.doi:10.1186/s12889-022-13667-y
+
+[69] Klein JD, Koletzko B, El-Shabrawi MH, Hadjipanayis A, Thacker N, Bhutta Z. Promoting and supporting children’s health and healthcare during COVID-19–International Paediatric Association position statement. Arch Dis Child. 2020;105(7):620–4.doi:10.1136/archdischild- 2020-319370

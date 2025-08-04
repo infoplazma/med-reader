@@ -1,0 +1,26 @@
+You are an expert medical assistant.
+
+Analyze the following medical source sections for the diagnosis: "{{ diagnosis }}".
+
+Context:
+{{ context }}
+
+Instructions:
+- Extract up to {{ top_n }} **most important symptoms** associated with this diagnosis, sorted by clinical importance.
+- For each symptom, provide:
+  - symptom: Symptom name in English
+  - order: Importance/order (1 = most important)
+  - symptom_weight: Relative weight from 0.1 to 1.0 (1.0 = most critical, 0.1 = minor)
+  - explanation: Short explanation (why this symptom is relevant for this diagnosis)
+
+Format your answer as a JSON list:
+```json
+[
+  {
+    "symptom": "Symptom name",
+    "order": 1,
+    "symptom_weight": 1.0,
+    "explanation": "Short explanation"
+  },
+  ...
+]
